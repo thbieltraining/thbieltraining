@@ -7,7 +7,7 @@
 <tr>
 <td width="60%" valign="middle">
 
-<h1>Nathan Gabriel ⚡</h1>
+<h1>NG⚡</h1>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FFC400&width=420&lines=Código+na+velocidade+do+trovão;Primeira+Forma%3A+Trovão+e+Clarão" alt="typing" />
 
